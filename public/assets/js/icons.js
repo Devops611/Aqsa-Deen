@@ -1,0 +1,86 @@
+export const ICON_PATHS = {
+  home: 'M3 10L12 3L21 10V21H14V14H10V21H3Z',
+  quran: 'M3 4Q8 2 12 6Q16 2 21 4V20Q16 18 12 22Q8 18 3 20ZM12 6V22',
+  hadith: 'M3 3H8V21H3ZM10 3H15V21H10ZM17 4L21 3L24 20L20 21Z',
+  dua: 'M12 21S2 15 2 8Q2 1 12 7Q22 1 22 8Q22 15 12 21Z',
+  salah: 'M19 3A10 10 0 1 0 22 17A8 8 0 0 1 19 3Z',
+  tasbih: 'M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2M12 6V12L17 14',
+  sunnah: 'M3 5H21V22H3ZM3 10H21M7 2V7M17 2V7',
+  academy: 'M2 8L12 3L22 8L12 13ZM6 10V17Q12 22 18 17V10',
+  library: 'M4 3H20V21H4ZM8 7H16M8 11H16M8 15H13',
+  scholar: 'M9 3Q12 0 15 3V12Q12 15 9 12ZM5 10V13Q12 21 19 13V10M12 18V23',
+  family: 'M8 3A4 4 0 1 0 8 11A4 4 0 1 0 8 3M1 22V17Q8 11 15 17V22M17 5A3 3 0 0 1 17 11M18 14Q23 15 23 21',
+  amanah: 'M3 5H19V21H3ZM3 5L16 2V5M16 11H22V17H16Z',
+  legacy: 'M12 2L21 6V12Q20 20 12 23Q4 20 3 12V6ZM8 12L11 15L17 9',
+  charity: 'M3 13H7L12 9L19 14L12 21L3 16ZM4 5L8 2L12 6L16 2L20 5L12 13',
+  blood: 'M12 2Q2 14 5 18Q12 26 19 18Q22 14 12 2Z',
+  sos: 'M12 2L23 21H1ZM12 8V14M12 17V19',
+  account: 'M12 2A5 5 0 1 0 12 12A5 5 0 1 0 12 2M3 23V19Q12 10 21 19V23',
+  sun: 'M12 6A6 6 0 1 0 12 18A6 6 0 1 0 12 6M12 0V3M12 21V24M0 12H3M21 12H24',
+  live: 'M3 6H21V20H3ZM8 2L12 6L16 2M10 10L16 13L10 16Z',
+  qibla: 'M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2M16 8L14 14L8 16L10 10Z',
+  ruqyah: 'M3 12H7L10 5L14 19L17 12H21',
+};
+
+export function icon(name) {
+  const path = ICON_PATHS[name] || ICON_PATHS.library;
+  return `<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="${path}"/></svg>`;
+}
+
+export const SERVICES = {
+  quran: ['Al Quran', 'Read, listen & memorize'],
+  hadith: ['Al Hadith', 'Source-based learning'],
+  dua: ['Dua & Azkar', 'Daily supplications'],
+  salah: ['Salah & Alarm', 'Prayer reminders'],
+  tasbih: ['Digital Tasbih', 'Private dhikr counter'],
+  sunnah: ['Sunnah Center', 'Daily prophetic guidance'],
+  qibla: ['Qibla', 'Prayer direction'],
+  deen: ['My Deen', 'Private worship records'],
+  academy: ['Islamic Academy', 'Lessons & quizzes'],
+  library: ['Islamic Library', 'Books & offline reading'],
+  scholar: ['Scholar Center', 'Lectures & learning'],
+  masail: ['Masail & Fatwa', 'Scholar-reviewed guidance'],
+  marriage: ['Marriage & Family', 'Rights and responsibilities'],
+  family: ['Family & Friends', 'Trusted contacts and safety'],
+  amanah: ['My Amanah', 'Debts and receivables'],
+  legacy: ['Wasiyyah & Legacy', 'Nominee and verified access'],
+  charity: ['Charity & Welfare', 'Projects and accountability'],
+  blood: ['Blood Donation', 'Hospital-verified matching'],
+  ruqyah: ['Ruqyah Center', 'Reviewed guidance'],
+  sos: ['Emergency Help', 'Official contacts and safety'],
+  live: ['Haramain', 'Authorized stream pending'],
+  account: ['Member Account', 'Registration and privacy'],
+  about: ['About AQSA DEEN', 'Our commitments'],
+};
+
+export const SERVICE_GROUPS = {
+  daily: ['quran', 'hadith', 'dua', 'salah', 'tasbih', 'sunnah', 'qibla', 'deen'],
+  learn: ['academy', 'library', 'scholar', 'masail'],
+  familygrid: ['marriage', 'family', 'amanah', 'legacy'],
+  helpgrid: ['charity', 'blood', 'ruqyah', 'sos'],
+};
+
+export const SERVICE_TO_MODULE = {
+  quran: 2,
+  hadith: 3,
+  dua: 7,
+  salah: 6,
+  tasbih: 23,
+  sunnah: 91,
+  qibla: 41,
+  deen: 23,
+  academy: 14,
+  library: 48,
+  scholar: 25,
+  masail: 4,
+  marriage: 5,
+  family: 83,
+  amanah: 76,
+  legacy: 96,
+  charity: 28,
+  blood: 43,
+  ruqyah: 67,
+  sos: 70,
+  live: 61,
+  account: 54,
+};

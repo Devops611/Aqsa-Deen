@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AQSA DEEN — Islamic Companion &amp; Registry</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <div class="studio">
+    <strong>AQSA DEEN · Full registry review · V1.1</strong>
+    <label>View
+      <select id="device">
+        <option value="desktop">PC / 1440</option>
+        <option value="tablet">Tablet / 768</option>
+        <option value="mobile">Mobile / 375</option>
+      </select>
+    </label>
+    <label>Motion
+      <select id="motion">
+        <option value="motion">Auto motion</option>
+        <option value="static">Without motion</option>
+      </select>
+    </label>
+    <label>Theme
+      <select id="theme">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+    <label>Workspace
+      <select id="workspace">
+        <option value="public">Public Website</option>
+        <option value="member">Member Dashboard</option>
+        <option value="admin">Admin Portal</option>
+      </select>
+    </label>
+  </div>
+
+  <main class="site motion" id="site">
+    <a class="sr" href="#knowledge">Skip to services</a>
+
+    <div class="top">
+      <div class="wrap">
+        <span>Faith · Knowledge · Humanity</span>
+        <span>Free access · Zero ads</span>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="wrap">
+        <a class="brand" href="#home">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M8 58V28Q8 15 32 4Q56 15 56 28V58Z" fill="#092e28" stroke="#c5a56b" stroke-width="1.5"/>
+            <path d="M15 33Q24 29 32 39Q40 29 49 33V49Q40 45 32 55Q24 45 15 49ZM32 39V55" fill="none" stroke="#e9d4a5" stroke-width="1.7"/>
+            <path d="M32 14L35 21L42 24L35 27L32 34L29 27L22 24L29 21Z" fill="#c5a56b"/>
+          </svg>
+          <span>
+            <strong>AQSA DEEN</strong>
+            <small>YOUR ISLAMIC COMPANION</small>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#knowledge">Knowledge</a>
+          <a href="#learning">Education</a>
+          <a href="#family">Family</a>
+          <a href="#humanity">Humanity</a>
+        </nav>
+        <div class="actions">
+          <button class="btn outline" id="searchButton" aria-expanded="false">Search</button>
+          <button class="btn login" data-service="account">Sign in</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="search" id="search">
+      <div class="wrap">
+        <label for="query">Search service names</label>
+        <input id="query" placeholder="Quran, prayer, family…">
+        <div class="results" id="results"></div>
+      </div>
+    </div>
+
+    <div id="workspacePanel" hidden></div>
+
+    <div id="publicPanel">
+      <section class="hero" id="home">
+        <div class="wrap">
+          <div class="hero-copy">
+            <div class="eyebrow">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+            <h1>A life of faith.<br><em>A world of goodness.</em></h1>
+            <p>Your lifelong companion for Islamic knowledge, worship, family, amanah and service to humanity.</p>
+            <div class="actions">
+              <a class="btn gold" href="#knowledge">Explore services</a>
+              <button class="btn outline" data-service="deen">My Deen</button>
+            </div>
+          </div>
+          <svg class="hero-art" viewBox="0 0 420 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <pattern id="pattern" width="50" height="50" patternUnits="userSpaceOnUse">
+                <path d="M25 0L36 14L50 25L36 36L25 50L14 36L0 25L14 14Z" fill="none" stroke="#c5a56b" stroke-width=".6"/>
+              </pattern>
+            </defs>
+            <rect width="420" height="400" fill="url(#pattern)" opacity=".25"/>
+            <circle class="halo" cx="220" cy="180" r="158" fill="none" stroke="#c5a56b" opacity=".55"/>
+            <path d="M48 400V175Q48 90 220 12Q392 90 392 175V400Z" fill="#17463b" stroke="#c5a56b" stroke-width="1.4"/>
+            <path d="M68 400V180Q68 105 220 35Q372 105 372 180V400Z" fill="#092e28" stroke="#c5a56b"/>
+            <path d="M94 400V185Q94 120 220 62Q346 120 346 185V400" fill="none" stroke="#c5a56b"/>
+            <circle class="spark" cx="230" cy="140" r="35" fill="#e5c88d"/>
+            <circle cx="245" cy="125" r="35" fill="#092e28"/>
+            <path d="M110 300Q165 276 220 300Q275 276 330 300V345Q275 323 220 350Q165 323 110 345ZM220 300V350" fill="#c5a56b22" stroke="#c5a56b" stroke-width="2"/>
+            <path d="M160 273V237Q160 220 175 209Q190 220 190 237V273ZM200 273V215Q200 188 220 172Q240 188 240 215V273ZM250 273V237Q250 220 265 209Q280 220 280 237V273Z" fill="#c5a56b33"/>
+          </svg>
+        </div>
+      </section>
+
+      <div class="wrap">
+        <section class="prayer">
+          <div class="sectionhead">
+            <h2>Daily prayer schedule</h2>
+            <span class="small">Doha · Preview</span>
+          </div>
+          <div class="prayers" id="prayers"></div>
+          <p class="small">Actual prayer schedule and location permissions are not connected.</p>
+          <button class="btn outline" data-service="salah">Prayer tracker &amp; alarm settings</button>
+        </section>
+
+        <section id="knowledge" class="section">
+          <div class="kicker">Knowledge &amp; worship</div>
+          <div class="sectionhead">
+            <h2>Live your Deen</h2>
+            <span class="small">Daily essentials</span>
+          </div>
+          <div class="grid" id="daily"></div>
+        </section>
+
+        <section class="verse">
+          <small>AYAH OF THE DAY</small>
+          <div class="ar" lang="ar">رَبِّ زِدْنِي عِلْمًا</div>
+          <p>My Lord, increase me in knowledge.</p>
+          <small>Quran 20:114 · excerpt</small>
+        </section>
+
+        <section class="section" id="learning">
+          <div class="kicker">Education &amp; library</div>
+          <div class="sectionhead"><h2>Learn and grow</h2></div>
+          <div class="grid" id="learn"></div>
+        </section>
+
+        <section class="section twocol">
+          <article class="panel">
+            <div class="art" id="liveart">Makkah &amp; Madinah</div>
+            <h3>Haramain</h3>
+            <p>Authorized, advertisement-free streaming is planned. No live feed connected.</p>
+            <button class="btn outline" data-service="live">Explore</button>
+          </article>
+          <article class="panel">
+            <div class="art" id="lessonart">Daily lesson</div>
+            <h3>One lesson at a time</h3>
+            <p>Read, understand and test your knowledge with a sample question.</p>
+            <button class="btn" data-service="academy">Start learning</button>
+          </article>
+        </section>
+
+        <section class="section" id="family">
+          <div class="kicker">Family, life &amp; responsibility</div>
+          <div class="sectionhead"><h2>Care for your loved ones</h2></div>
+          <div class="grid" id="familygrid"></div>
+        </section>
+
+        <section class="section" id="humanity">
+          <div class="kicker">Mercy in action</div>
+          <div class="sectionhead"><h2>Serve humanity</h2></div>
+          <div class="grid" id="helpgrid"></div>
+        </section>
+
+        <section class="sosbar">
+          <div>
+            <b>Need emergency help?</b>
+            <small>Use official local emergency services in an actual emergency.</small>
+          </div>
+          <button class="btn outline" data-service="sos">Emergency information</button>
+        </section>
+
+        <section class="panel" style="margin-bottom:30px">
+          <h3>Our commitment</h3>
+          <p>Equal access, voluntary support, verified knowledge, privacy and accountable service. No active fundraising in this prototype.</p>
+          <button class="btn outline" data-service="about">About AQSA DEEN</button>
+        </section>
+      </div>
+    </div>
+
+    <section class="wrap section" id="registry">
+      <div class="sectionhead">
+        <h2>All 96 modules</h2>
+        <span id="moduleCount" class="small"></span>
+      </div>
+      <input id="moduleQuery" placeholder="Search name, ID, scope…" aria-label="Search modules">
+      <div class="actions" style="margin:12px 0">
+        <select id="releaseFilter" aria-label="Release">
+          <option value="all">All releases</option>
+          <option>R1</option>
+          <option>R2</option>
+          <option>R3</option>
+        </select>
+      </div>
+      <div id="moduleGrid" class="grid"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div>
+          <strong>AQSA DEEN</strong>
+          <p>Your lifelong Islamic companion.</p>
+          <small>UI review prototype · No live services · Brand clearance pending</small>
+        </div>
+        <div>
+          <b>Explore</b>
+          <a href="#knowledge">Knowledge</a>
+          <a href="#learning">Education</a>
+          <a href="#family">Family</a>
+        </div>
+        <div>
+          <b>Trust</b>
+          <a href="#humanity">Humanity</a>
+          <a href="#home">Back to top</a>
+          <a href="#home" data-service="about">About &amp; privacy</a>
+        </div>
+      </div>
+    </footer>
+
+    <nav class="bottom" id="bottom" aria-label="Mobile quick navigation"></nav>
+
+    <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+      <button class="close" data-action="close-modal" aria-label="Close">×</button>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+    </dialog>
+  </main>
+
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>
